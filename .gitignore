@@ -1,0 +1,33 @@
+# Virtual environment
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Secrets and credentials
+.env
+.env.*
+!.env.example
+
+# IDE settings
+.vscode/
+
+# Logs
+logs/
+*.log
+
+# Confidential documents and local data
+data/documents/
+data/legal_sources/
+
+# Database backups
+*.dump
+*.db
+*.backup
+
+# Local models
+models/
